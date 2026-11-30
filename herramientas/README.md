@@ -34,6 +34,7 @@ Revisados y probados el 26/11/2026 con los videos del canal.
 | `higgsfield` | Para entrenar modelos de lenguaje en servidores con varias GPU. No tiene nada de video. |
 | `open-higgsfield` | Página para generar videos con la API **de pago** de Higgsfield (necesita clave con créditos). |
 | `open-source-higgsfield` | Solo una lista de enlaces. |
+| `rtk` | «Rust Token Killer»: comprime la salida de los comandos (tests, logs, diffs) antes de que la lea un agente de IA como Claude, para gastar menos tokens. Licencia Apache-2.0 + BUSL-1.1. No toca los videos; serviría para que las sesiones largas de render rindan más, pero hay que instalarlo como hook de Claude Code en tu computadora. |
 
 ## Otra mejora encontrada (sin herramientas nuevas)
 
