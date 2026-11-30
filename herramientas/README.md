@@ -35,6 +35,10 @@ Revisados y probados el 26/11/2026 con los videos del canal.
 | `open-higgsfield` | Página para generar videos con la API **de pago** de Higgsfield (necesita clave con créditos). |
 | `open-source-higgsfield` | Solo una lista de enlaces. |
 | `rtk` | «Rust Token Killer»: comprime la salida de los comandos (tests, logs, diffs) antes de que la lea un agente de IA como Claude, para gastar menos tokens. Licencia Apache-2.0 + BUSL-1.1. No toca los videos; serviría para que las sesiones largas de render rindan más, pero hay que instalarlo como hook de Claude Code en tu computadora. |
+| `context-mode` | Plugin para agentes de código: guarda la salida larga de las herramientas en una base local y solo le pasa a Claude lo que pide, para ahorrar contexto. Licencia Elastic-2.0 (gratis, código visible). No toca los videos. |
+| `caveman` | Hace que el agente responda en frases cortas («estilo cavernícola») y lea menos, para gastar menos tokens; trae también su propia app de agente. Apache-2.0 / MIT. No toca los videos. |
+| `code-review-graph` | Arma un grafo del código (funciones, llamadas, archivos) y se lo da a Claude por MCP para revisar cambios con precisión. MIT. Sirve para revisar código, no para los videos. |
+| `repomix` | Junta todo un repositorio en un solo archivo de texto para pegárselo a una IA. MIT. Útil para pedirle a otra IA que revise el motor de los relatos, no mejora los videos. |
 
 ## Otra mejora encontrada (sin herramientas nuevas)
 

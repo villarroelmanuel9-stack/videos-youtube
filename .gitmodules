@@ -52,3 +52,15 @@
 [submodule "herramientas/rtk"]
 	path = herramientas/rtk
 	url = https://github.com/rtk-ai/rtk.git
+[submodule "herramientas/context-mode"]
+	path = herramientas/context-mode
+	url = https://github.com/mksglu/context-mode.git
+[submodule "herramientas/caveman"]
+	path = herramientas/caveman
+	url = https://github.com/JuliusBrussee/caveman.git
+[submodule "herramientas/code-review-graph"]
+	path = herramientas/code-review-graph
+	url = https://github.com/tirth8205/code-review-graph.git
+[submodule "herramientas/repomix"]
+	path = herramientas/repomix
+	url = https://github.com/yamadashy/repomix.git
